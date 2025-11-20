@@ -1,0 +1,11 @@
+post_id,account_id,post_type,content,likes,comments,shares,post_date,reach,engagement,content_category,best_time_to_post,target_gender,target_age_range
+101,1,image,"Nuevo plato bandeja paisa especial - ¡Ven y pruébalo!",156,23,5,2024-09-01 12:30:00,1250,14.7,food,12:00-14:00,M,25-45
+102,1,video,"Cómo preparamos nuestro ajíaco santafereño",234,45,12,2024-09-02 13:00:00,1890,15.2,food,12:00-14:00,F,25-50
+103,2,image,"Nuevo grano de café importado de Huila",189,34,8,2024-09-01 08:00:00,1560,14.8,beverage,08:00-10:00,F,20-35
+104,3,carousel,"Nueva colección streetwear otoño 2024",345,67,23,2024-09-03 16:00:00,2780,12.1,fashion,16:00-18:00,M,18-30
+105,4,text,"Oferta de empleo: Desarrollador Python Senior",45,12,2,2024-09-02 09:00:00,890,6.6,business,09:00-11:00,M,25-40
+106,5,image,"Nuevas mochilas wayúu artesanales",123,18,4,2024-09-01 14:00:00,1100,13.2,shopping,14:00-16:00,F,25-55
+107,6,video,"Rutina de ejercicios para principiantes",567,89,45,2024-09-03 07:00:00,4500,15.6,fitness,07:00-09:00,F,18-35
+108,7,image,"Los 10 libros más vendidos del mes",78,9,1,2024-09-02 11:00:00,950,9.3,education,11:00-13:00,F,25-50
+109,8,carousel,"5 destinos imperdibles en Colombia",289,45,15,2024-09-01 20:00:00,2300,12.1,travel,20:00-22:00,F,25-45
+110,9,video,"Concierto en vivo este viernes",432,67,28,2024-09-03 19:00:00,3200,16.4,music,19:00-21:00,M,18-35

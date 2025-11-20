@@ -1,0 +1,11 @@
+interaction_id,post_id,user_id,interaction_type,interaction_time,user_age,user_gender,user_interests,user_location
+1001,101,201,like,2024-09-01 12:35:00,32,M,"comida,deportes,tecnologia",Bogotá
+1002,101,202,comment,2024-09-01 12:40:00,28,F,"comida,viajes,moda",Bogotá
+1003,101,203,like,2024-09-01 12:38:00,45,M,"comida,cultura,musica",Bogotá
+1004,102,204,share,2024-09-02 13:15:00,35,F,"comida,familia,hogar",Medellín
+1005,102,205,like,2024-09-02 13:10:00,29,M,"comida,tecnologia,deportes",Cali
+1006,103,206,comment,2024-09-01 08:20:00,25,F,"cafe,lectura,musica",Medellín
+1007,103,207,like,2024-09-01 08:15:00,31,F,"cafe,moda,viajes",Bogotá
+1008,104,208,share,2024-09-03 16:30:00,22,M,"moda,musica,deportes",Cali
+1009,104,209,like,2024-09-03 16:25:00,19,F,"moda,arte,cine",Barranquilla
+1010,105,210,comment,2024-09-02 09:20:00,28,M,"tecnologia,programacion,negocios",Bogotá

@@ -1,0 +1,11 @@
+user_id,username,full_name,followers,following,posts_count,biography,is_business,category,engagement_rate,last_post_likes,last_post_comments,interests,age_range,gender,inferred_location
+1,restaurantebogota,Restaurante La Casona,1250,350,45,"Deliciosa comida tradicional colombiana en el corazón de Bogotá",True,Restaurant,4.2,89,12,"comida,colombiana,bogota,restaurante",25-45,M,Bogotá
+2,cafetacuba,Café Tacuba,890,200,32,"El mejor café de especialidad en Medellín",True,Cafe,5.1,120,25,"cafe,medellin,especialidad,barista",20-35,F,Medellín
+3,moda_urbana_style,Moda Urbana,4500,800,156,"Tienda de ropa urbana y streetwear",True,Clothing Store,3.8,210,18,"moda,streetwear,urbano,ropa",18-30,M,Cali
+4,tech_solutions_co,Tech Solutions,3200,450,78,"Soluciones tecnológicas para tu empresa",True,Technology,2.9,45,5,"tecnologia,software,empresas,bogota",25-50,M,Bogotá
+5,artesanias_col,Artesanías Colombianas,1200,300,67,"Artesanías 100% colombianas hechas a mano",True,Shopping & Retail,4.5,78,15,"artesanias,colombia,hechoamano,cultura",30-60,F,Cartagena
+6,fitness_life_co,Fitness Life,8900,1200,234,"Tu guía para una vida fitness y saludable",True,Health/Beauty,6.2,450,89,"fitness,salud,ejercicio,nutricion",18-40,F,Medellín
+7,libros_ya,Libros Ya,2300,400,89,"La mejor selección de libros en Colombia",True,Book Store,3.2,67,8,"libros,lectura,cultura,educacion",20-55,M,Bogotá
+8,viajes_colombia,Viajes Colombia,5600,700,123,"Descubre los mejores destinos de Colombia",True,Travel Agency,4.8,156,23,"viajes,turismo,colombia,aventura",25-50,F,Cali
+9,musica_viva,Musica Viva,3400,500,95,"Promoviendo artistas colombianos independientes",True,Musician/Band,5.4,189,34,"musica,artistas,conciertos,cultura",18-35,M,Barranquilla
+10,eco_productos,Eco Productos,1800,350,56,"Productos ecológicos y sostenibles",True,Product/Service,4.1,92,14,"ecologia,sostenible,natural,ambiente",25-45,F,Bogotá
